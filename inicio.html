@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="LUMIÈRE Beauty — descubra uma nova forma de expressar sua beleza.">
+
+    <title>LUMIÈRE Beauty</title>
+
+    <link rel="shortcut icon" href="assets/icons/favicon.ico" type="image/x-icon">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Fontes -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="announcement">
+            FRETE GRÁTIS EM COMPRAS ACIMA DE R$ 199
+        </div>
+
+        <nav class="navbar container">
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+                ☰
+            </button>
+
+            <a href="inicio.html" class="logo">
+                LUMIÈRE<span> BEAUTY</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#products">Produtos</a></li>
+                <li><a href="#categories">Categorias</a></li>
+                <li><a href="#about">Sobre nós</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-button" id="cartButton" aria-label="Abrir carrinho">
+                    ♡ <span id="cartCount">0</span>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">BEAUTY IS AN ART</span>
+
+                <h1>
+                    Sua beleza.<br>
+                    Sua <em>essência.</em>
+                </h1>
+
+                <p>
+                    Descubra produtos que celebram sua individualidade
+                    e transformam pequenos momentos em grandes experiências.
+                </p>
+
+                <a href="#products" class="button">
+                    Explorar coleção
+                    <span>↗</span>
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img
+                    src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1200"
+                    alt="Produtos e acessórios de maquiagem"
+                >
+            </div>
+
+            <span class="hero-decoration">LUMIÈRE — BEAUTY COLLECTION</span>
+        </section>
+
+        <!-- CATEGORIAS -->
+        <section class="categories section-padding" id="categories">
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE</span>
+                <h2>Encontre sua <em>beleza.</em></h2>
+                <p>Um universo de possibilidades para você.</p>
+            </div>
+
+            <div class="category-grid">
+
+                <a href="#products" class="category-card">
+                    <img src="/img/mulher1.jpg" alt="Batons">
+                </a>
+
+            </div>
+        </section>
+
+        <!-- PRODUTOS -->
+        <section class="products section-padding" id="products">
+
+            <div class="section-heading">
+                <span class="eyebrow">NOSSOS FAVORITOS</span>
+                <h2>Mais que produtos, <em>experiências.</em></h2>
+                <p>Descubra os queridinhos da nossa coleção.</p>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+            </div>
+
+        </section>
+
+        <!-- SOBRE -->
+        <section class="about section-padding" id="about">
+            <div class="about-image">
+                <img
+                    src="img/maquiagem1.jpg"
+                    alt="Detalhes de beleza e maquiagem"
+                >
+            </div>
+
+            <div class="about-content">
+                <span class="eyebrow">NOSSA ESSÊNCIA</span>
+
+                <h2>Beleza que vai além da <em>aparência.</em></h2>
+
+                <p>
+                    Acreditamos que a maquiagem é uma forma de expressão.
+                    Cada cor, textura e detalhe revela algo único sobre você.
+                </p>
+
+                <p>
+                    Na LUMIÈRE, celebramos a liberdade de experimentar,
+                    criar e descobrir sua própria essência.
+                </p>
+
+                <a href="#products" class="text-link">
+                    Conheça nossa coleção ↗
+                </a>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter section-padding">
+            <span class="eyebrow">FIQUE POR DENTRO</span>
+            <h2>Um toque de beleza na sua <em>inbox.</em></h2>
+
+            <p>Receba novidades, lançamentos e inspirações.</p>
+
+            <form id="newsletterForm" class="newsletter-form">
+                <input
+                    type="email"
+                    id="newsletterEmail"
+                    placeholder="Seu melhor e-mail"
+                    aria-label="Seu e-mail"
+                    required
+                >
+                <button type="submit">Inscrever-se ↗</button>
+            </form>
+
+            <p id="newsletterMessage" class="form-message" aria-live="polite"></p>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                LUMIÈRE<span> BEAUTY</span>
+            </a>
+
+            <p>Beleza é uma forma de arte.</p>
+
+            <div class="footer-links">
+                <a href="#home">Início</a>
+                <a href="#products">Produtos</a>
+                <a href="#about">Sobre</a>
+            </div>
+
+            <p class="copyright">
+                © <span id="currentYear"></span> LUMIÈRE Beauty. Projeto demonstrativo.
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- CARRINHO -->
+    <div class="cart-overlay" id="cartOverlay">
+        <aside class="cart-panel" aria-label="Carrinho de compras">
+
+            <div class="cart-header">
+                <h2>Seu carrinho</h2>
+                <button id="closeCart" aria-label="Fechar carrinho">✕</button>
+            </div>
+
+            <div id="cartItems" class="cart-items"></div>
+
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Subtotal</span>
+                    <strong id="cartTotal">R$ 0,00</strong>
+                </div>
+
+                <button class="button checkout-button" id="checkoutButton">
+                    Finalizar demonstração
+                </button>
+            </div>
+
+        </aside>
+    </div>
+
+    <script src="produtos.js"></script>
+    <script src="interacoes.js"></script>
+
+</body>
+</html>
