@@ -2,7 +2,7 @@
 const PRODUCTS = [
     {
         id: 1,
-        name: "Velvet Lipstick",
+        name: "Batom Aveludado",
         category: "Lábios",
         description: "Batom cremoso acabamento aveludado",
         price: 59.90,
@@ -10,7 +10,7 @@ const PRODUCTS = [
     },
     {
         id: 2,
-        name: "Rose Blush",
+        name: "Blush Rosado",
         category: "Pele",
         description: "Blush compacto efeito natural",
         price: 49.90,
@@ -18,7 +18,7 @@ const PRODUCTS = [
     },
     {
         id: 3,
-        name: "Glow Foundation",
+        name: "Base Iluminadora",
         category: "Pele",
         description: "Base de cobertura uniforme",
         price: 89.90,
@@ -26,7 +26,7 @@ const PRODUCTS = [
     },
     {
         id: 4,
-        name: "Dream Palette",
+        name: "Paleta dos Sonhos",
         category: "Olhos",
         description: "Paleta de sombras com tons sofisticados",
         price: 79.90,

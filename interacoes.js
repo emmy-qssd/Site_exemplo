@@ -1,7 +1,6 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    // ELEMENTOS
     const productGrid = document.getElementById("productGrid");
     const cartButton = document.getElementById("cartButton");
     const cartOverlay = document.getElementById("cartOverlay");
